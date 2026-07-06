@@ -1,0 +1,25 @@
+# Build output
+x64/
+Release/
+Debug/
+*.dll
+*.pdb
+*.exp
+*.lib
+*.obj
+*.log
+*.tlog
+*.ipdb
+*.iobj
+*.manifest
+
+# VS
+.vs/
+*.user
+*.suo
+*.sdf
+ipch/
+
+# Build artifacts
+msbuild_*.txt
+build_*.bat

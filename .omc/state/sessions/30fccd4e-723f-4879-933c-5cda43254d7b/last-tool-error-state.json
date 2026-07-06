@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls -la \\\"D:/softwares/TrafficMonitor/\\\"*.ini \\\"D:/softwares/TrafficMonitor/\\\"*.cfg 2>/dev/null\",\"description\":\"检查插件配置文件\"}",
+  "error": "Exit code 2\n-rw-r--r-- 1 xuan.chen 1049089 6865 Jul  6 13:50 D:/softwares/TrafficMonitor/config.ini\n-rw-r--r-- 1 xuan.chen 1049089   37 Jul  6 13:57 D:/softwares/TrafficMonitor/global_cfg.ini",
+  "timestamp": "2026-07-06T05:58:02.878Z",
+  "retry_count": 1
+}
